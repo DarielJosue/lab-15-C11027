@@ -1,4 +1,5 @@
 import "dotenv/config";
+import { fileURLToPath } from "node:url";
 import express from "express";
 import { getAll } from "./routes/albumes/getAll.js";
 import { getBySlug } from "./routes/albumes/getBySlug.js";
@@ -48,6 +49,10 @@ app.use((req, res) => {
   res.status(404).json({ error: "Ruta no encontrada" });
 });
 
-app.listen(PORT, HOST, () => {
-  console.log(`Servidor en http://${HOST}:${PORT}/`);
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  app.listen(PORT, HOST, () => {
+    console.log(`Servidor en http://${HOST}:${PORT}/`);
+  });
+}
+
+export default app;
