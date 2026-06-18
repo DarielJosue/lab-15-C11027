@@ -1,0 +1,86 @@
+[
+  {
+    "titulo": "Room for Squares",
+    "artista": "John Mayer",
+    "genero": "Pop Rock",
+    "anio": 2001,
+    "sello": "Columbia",
+    "pistas": 12,
+    "imagen": "room_for_squares.avif",
+    "slug": "room-for-squares",
+    "resumen": "El album debut de John Mayer que lo lanzo a la fama.",
+    "descripcion": "Room for Squares es el primer album de estudio de John Mayer, lanzado en 2001. Incluye exitos como No Such Thing y Your Body Is a Wonderland, que le valio un Grammy."
+  },
+  {
+    "titulo": "Heavier Things",
+    "artista": "John Mayer",
+    "genero": "Pop Rock",
+    "anio": 2003,
+    "sello": "Columbia",
+    "pistas": 10,
+    "imagen": "heavier_things.avif",
+    "slug": "heavier-things",
+    "resumen": "El segundo album de John Mayer, mas maduro y reflexivo.",
+    "descripcion": "Heavier Things muestra una evolucion sonora respecto a Room for Squares, con letras mas profundas. Daughters le gano a Mayer el Grammy a Cancion del Ano en 2005."
+  },
+  {
+    "titulo": "Continuum",
+    "artista": "John Mayer",
+    "genero": "Blues Rock",
+    "anio": 2006,
+    "sello": "Columbia",
+    "pistas": 12,
+    "imagen": "continuum.avif",
+    "slug": "continuum",
+    "resumen": "El album que consolido a John Mayer como guitarrista de blues de primer nivel.",
+    "descripcion": "Continuum es considerado la obra maestra de Mayer. Grabado con influencias de Stevie Ray Vaughan y B.B. King, incluye Gravity y Slow Dancing in a Burning Room, himnos del blues moderno."
+  },
+  {
+    "titulo": "Battle Studies",
+    "artista": "John Mayer",
+    "genero": "Pop Rock",
+    "anio": 2009,
+    "sello": "Columbia",
+    "pistas": 11,
+    "imagen": "battle_studies.avif",
+    "slug": "battle-studies",
+    "resumen": "Un album sobre el amor y sus batallas personales.",
+    "descripcion": "Battle Studies explora temas de amor, perdida y relaciones. Half of My Heart, en dueto con Taylor Swift, fue uno de sus mayores exitos comerciales."
+  },
+  {
+    "titulo": "Born and Raised",
+    "artista": "John Mayer",
+    "genero": "Folk Rock",
+    "anio": 2012,
+    "sello": "Columbia",
+    "pistas": 13,
+    "imagen": "born_and_raised.avif",
+    "slug": "born-and-raised",
+    "resumen": "Un giro introspectivo hacia el folk y el country.",
+    "descripcion": "Born and Raised marca un cambio de direccion hacia sonidos acusticos y folk. Grabado tras un problema de voz que silo a Mayer, el album refleja vulnerabilidad y crecimiento personal."
+  },
+  {
+    "titulo": "Paradise Valley",
+    "artista": "John Mayer",
+    "genero": "Folk Rock",
+    "anio": 2013,
+    "sello": "Columbia",
+    "pistas": 13,
+    "imagen": "paradise_valley.avif",
+    "slug": "paradise-valley",
+    "resumen": "La continuacion sonora de Born and Raised con colaboraciones especiales.",
+    "descripcion": "Paradise Valley mantiene la estética folk de su predecesor e incluye duetos con Katy Perry y Frank Ocean. Paper Doll y Who You Love son sus cortes mas destacados."
+  },
+  {
+    "titulo": "The Search for Everything",
+    "artista": "John Mayer",
+    "genero": "Pop Soul",
+    "anio": 2017,
+    "sello": "Columbia",
+    "pistas": 22,
+    "imagen": "search_of_everything.avif",
+    "slug": "the-search-for-everything",
+    "resumen": "El regreso definitivo de John Mayer con su sonido mas eclectico.",
+    "descripcion": "Lanzado originalmente en dos EPs (Wave One y Wave Two) antes de la edicion completa, The Search for Everything reune pop, blues y soul. New Light fue su cancion mas viral."
+  }
+]

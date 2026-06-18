@@ -1,0 +1,21 @@
+{
+  "name": "lab-14-C11027",
+  "version": "1.0.0",
+  "description": "DiscoStore - API REST del catalogo de albumes con Express y SQLite",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch index.js",
+    "dev": "nodemon index.js",
+    "createdb": "node data/createdb.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^5.1.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
